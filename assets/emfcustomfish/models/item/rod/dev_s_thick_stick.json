@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "emfcustomfish:item/rod/dev_s_thick_stick"
+  }
+}

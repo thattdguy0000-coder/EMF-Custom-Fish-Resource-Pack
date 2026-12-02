@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:fishing_rod/cast",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "emfcustomfish:item/rod/dev_s_thick_stick"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "emfcustomfish:item/rod/dev_s_thick_stick_cast"
+    }
+  }
+}
